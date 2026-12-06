@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=A995FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Ashikur+Rahman+%F0%9F%91%8B;Full+Stack+Developer+from+Chattogram;Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;Building+fintech+%26+SaaS+products" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=A995FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Ashikur+Rahman;Full+Stack+Developer+from+Chattogram;Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;Building+fintech+%26+SaaS+products" alt="Typing intro" />
 
 <a href="https://ashikurdev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7c5cff?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="https://drive.google.com/file/d/1rfO1Hj9djK6Gj8rU9caK6Bnv4qQywHSh/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-1f6feb?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
@@ -14,12 +14,12 @@
 
 ---
 
-### 🧑‍💻 About me
+### About me
 
 ```ts
 const ashikur = {
   role: "Full Stack Developer",
-  location: "Chattogram, Bangladesh 🇧🇩",
+  location: "Chattogram, Bangladesh",
   work: "Needy Global Advisory: building fintech products",
   study: "B.Sc. Computer Science @ University of the People",
   dailyStack: ["Next.js", "TypeScript", "Node.js", "PostgreSQL", "Prisma"],
@@ -31,7 +31,7 @@ const ashikur = {
 
 ---
 
-### 🛠️ Tech stack
+### Tech stack
 
 <table>
   <tr>
@@ -45,18 +45,18 @@ const ashikur = {
     <td align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&perline=5" /></td>
   </tr>
   <tr>
-    <td align="center" colspan="3"><sub>🌱 Getting comfortable with</sub><br/><img src="https://skillicons.dev/icons?i=python,docker,linux,githubactions" /></td>
+    <td align="center" colspan="3"><sub>Getting comfortable with</sub><br/><img src="https://skillicons.dev/icons?i=python,docker,linux,githubactions" /></td>
   </tr>
 </table>
 
 ---
 
-### 💼 Client work (live)
+### Client work (live)
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>💰 <a href="https://needyshare.com">Needy Share</a></h4>
+      <h4><a href="https://needyshare.com">Needy Share</a></h4>
       Investment platform. Sign up, KYC check, deposits and daily earnings. Wallet updates run inside DB transactions so money never goes missing.
       <br/><br/>
       <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" />
@@ -65,7 +65,7 @@ const ashikur = {
       <img src="https://img.shields.io/badge/NextAuth-7c5cff?style=flat-square" />
     </td>
     <td width="50%" valign="top">
-      <h4>🩺 <a href="https://washefa.com">washefa</a></h4>
+      <h4><a href="https://washefa.com">washefa</a></h4>
       Clinic and doctor management SaaS, built at Needy Global Advisory. Online booking with no double-booking, digital prescriptions and patient history.
       <br/><br/>
       <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" />
@@ -75,7 +75,7 @@ const ashikur = {
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4>🤖 <a href="https://ashikurdev.vercel.app/projects/ahona/">Ahona</a>: AI sales bot for a Facebook page</h4>
+      <h4><a href="https://ashikurdev.vercel.app/projects/ahona/">Ahona</a>: AI sales bot for a Facebook page</h4>
       Replies to a textile brand's Messenger customers, answers product questions with real prices, takes orders and shares order details. Built in n8n with OpenAI agents that can only answer through product and order API tools, plus Redis dedupe so no customer gets a double reply, a human takeover switch and timed follow-ups.
       <br/><br/>
       <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
@@ -89,12 +89,12 @@ const ashikur = {
 
 ---
 
-### ⭐ Featured projects
+### Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏙️ CityFix</h3>
+      <h3>CityFix</h3>
       <b>Citizens report city problems and track them until they are fixed.</b> Three roles (Citizen, Staff, Admin), each with its own dashboard.
       <br/><br/>
       • REST API on Express 5 + Prisma + PostgreSQL<br/>
@@ -105,12 +105,12 @@ const ashikur = {
       <br/><br/>
       <img src="https://img.shields.io/badge/Express-000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" /> <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js&logoColor=white" />
       <br/><br/>
-      🔗 <a href="https://cityfixt.netlify.app">Live demo</a> (one-click demo login) ·
+      <a href="https://cityfixt.netlify.app">Live demo</a> (one-click demo login) ·
       <a href="https://github.com/ashikurahman1/CityFix-B2A6">API code</a> ·
       <a href="https://github.com/ashikurahman1/CityFix-B2A7-Client">Client code</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🏠 RentNest</h3>
+      <h3>RentNest</h3>
       <b>Rental property marketplace.</b> Landlords list properties, tenants send rental requests, landlords approve or reject them.
       <br/><br/>
       • Separate backend API and Next.js frontend<br/>
@@ -121,50 +121,44 @@ const ashikur = {
       <br/><br/>
       <img src="https://img.shields.io/badge/Express-000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" /> <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" /> <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
       <br/><br/>
-      🔗 <a href="https://rentnest-beryl.vercel.app/">Live demo</a> ·
+      <a href="https://rentnest-beryl.vercel.app/">Live demo</a> ·
       <a href="https://github.com/ashikurahman1/RentNest-Backend-API">API code</a> ·
       <a href="https://github.com/ashikurahman1/RentNest-Frontend">Client code</a>
     </td>
   </tr>
 </table>
 
-### 🧪 Database & DevOps work
+### Database & DevOps work
 
-<div align="center">
-
-<a href="https://github.com/ashikurahman1/Football-Ticket-Booking-System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ashikurahman1&repo=Football-Ticket-Booking-System&bg_color=0a0a0f&title_color=a995ff&icon_color=7c5cff&text_color=c9c9d6&hide_border=true" /></a>
-<a href="https://github.com/ashikurahman1/Next-Express-Docker-CI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ashikurahman1&repo=Next-Express-Docker-CI&bg_color=0a0a0f&title_color=a995ff&icon_color=7c5cff&text_color=c9c9d6&hide_border=true" /></a>
-
-</div>
+- **[Football Ticket Booking System](https://github.com/ashikurahman1/Football-Ticket-Booking-System):** ERD, relational schema, data seeding and SQL queries for a ticket booking system
+- **[Next-Express-Docker-CI](https://github.com/ashikurahman1/Next-Express-Docker-CI):** Next.js + Express in Docker with a GitHub Actions CI pipeline
 
 ---
 
-### 🔭 Going deeper right now
+### Going deeper right now
 
 I already ship full stack apps. Now I'm working on the parts that make them hold up under real load:
 
-- ⚙️ **Node.js internals:** event loop, libuv thread pool, streams and backpressure, worker threads vs cluster
-- 🏗️ **System design:** layered architecture, caching strategies, background job queues
-- 🗄️ **PostgreSQL:** indexing, query plans, transactions and isolation levels
-- 🧪 **Testing:** integration tests with Vitest & Supertest
-- 🐳 **Docker & CI/CD:** container builds and GitHub Actions pipelines
+- **Node.js internals:** event loop, libuv thread pool, streams and backpressure, worker threads vs cluster
+- **System design:** layered architecture, caching strategies, background job queues
+- **PostgreSQL:** indexing, query plans, transactions and isolation levels
+- **Testing:** integration tests with Vitest & Supertest
+- **Docker & CI/CD:** container builds and GitHub Actions pipelines
 
 ---
 
-### 📊 GitHub stats
+### GitHub stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ashikurahman1&show_icons=true&count_private=true&bg_color=0a0a0f&title_color=a995ff&icon_color=7c5cff&text_color=c9c9d6&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashikurahman1&layout=compact&langs_count=6&bg_color=0a0a0f&title_color=a995ff&text_color=c9c9d6&hide_border=true" />
-
-<img src="https://streak-stats.demolab.com?user=ashikurahman1&background=0a0a0f&ring=7c5cff&fire=a995ff&currStreakLabel=a995ff&sideLabels=c9c9d6&dates=8d8d9e&currStreakNum=ffffff&sideNums=ffffff&stroke=2e2660&hide_border=true" />
+<img height="180" src="https://raw.githubusercontent.com/ashikurahman1/ashikurahman1/output/stats.svg" alt="GitHub stats" />
+<img height="180" src="https://raw.githubusercontent.com/ashikurahman1/ashikurahman1/output/top-langs.svg" alt="Most used languages" />
 
 </div>
 
-### 📈 Contribution activity
+### Contribution activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ashikurahman1&bg_color=0a0a0f&color=c9c9d6&line=7c5cff&point=a995ff&area=true&area_color=7c5cff&hide_border=true" width="100%" />
+<img src="https://raw.githubusercontent.com/ashikurahman1/ashikurahman1/output/activity.svg" alt="Contributions in the last 90 days" width="100%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ashikurahman1/ashikurahman1/output/github-snake-dark.svg" />
@@ -172,8 +166,10 @@ I already ship full stack apps. Now I'm working on the parts that make them hold
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/ashikurahman1/ashikurahman1/output/github-snake-dark.svg" />
 </picture>
 
+<sub>Stats are built by this repo's own GitHub Action every 12 hours, so they never depend on a public stats server.</sub>
+
 ---
 
 <div align="center">
-  <sub>Thanks for stopping by. If something here helps you, a ⭐ on the repo means a lot.</sub>
+  <sub>Thanks for stopping by. If something here helps you, a star on the repo means a lot.</sub>
 </div>

@@ -1,5 +1,7 @@
-name: Generate contribution snake
+name: Generate profile assets (snake + stats)
 
+# Builds every image the README needs and publishes them to the `output` branch,
+# so nothing depends on public stats servers that go down or run out of quota.
 on:
   schedule:
     - cron: "0 */12 * * *"   # every 12 hours
@@ -13,8 +15,19 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Stats, languages and activity cards
+        run: node scripts/stats.mjs "${{ github.repository_owner }}" dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
