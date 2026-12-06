@@ -87,7 +87,7 @@ ${body}
 // ---------- stats card ----------
 const rows = [
   ["Contributions (last year)", cc.contributionCalendar.totalContributions],
-  ["Commits (last year)", cc.totalCommitContributions + cc.restrictedContributionsCount],
+  ["Public commits (last year)", cc.totalCommitContributions],
   ["Pull requests", user.pullRequests.totalCount],
   ["Public repos", repoCount],
   ["Stars earned", stars],
