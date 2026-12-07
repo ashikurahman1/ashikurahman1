@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=A995FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Ashikur+Rahman;Full+Stack+Developer+from+Chattogram;Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;Building+fintech+%26+SaaS+products" alt="Typing intro" />
 
-<a href="https://ashikurdev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7c5cff?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://ashikurahman.dev"><img src="https://img.shields.io/badge/Portfolio-7c5cff?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="https://drive.google.com/file/d/1rfO1Hj9djK6Gj8rU9caK6Bnv4qQywHSh/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-1f6feb?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/ashikur-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://www.facebook.com/ashikurrdev"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
@@ -75,7 +75,7 @@ const ashikur = {
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4><a href="https://ashikurdev.vercel.app/projects/ahona/">Ahona</a>: AI sales bot for a Facebook page</h4>
+      <h4><a href="https://ashikurahman.dev/projects/ahona/">Ahona</a>: AI sales bot for a Facebook page</h4>
       Replies to a textile brand's Messenger customers, answers product questions with real prices, takes orders and shares order details. Built in n8n with OpenAI agents that can only answer through product and order API tools, plus Redis dedupe so no customer gets a double reply, a human takeover switch and timed follow-ups.
       <br/><br/>
       <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
