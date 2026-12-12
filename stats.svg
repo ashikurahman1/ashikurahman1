@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="220" viewBox="0 0 495 220" role="img" aria-label="GitHub stats">
+<rect x="0.5" y="0.5" width="494" height="219" rx="12" fill="#0a0a0f" stroke="#2e2660"/>
+<text x="24" y="38" fill="#a995ff" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600">GitHub stats</text>
+<circle cx="30" cy="71" r="4" fill="#7c5cff"/>
+<text x="44" y="76" fill="#c9c9d6" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14">Contributions (last year)</text>
+<text x="300" y="76" fill="#ffffff" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end">1.8k</text>
+<circle cx="30" cy="97" r="4" fill="#7c5cff"/>
+<text x="44" y="102" fill="#c9c9d6" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14">Public commits (last year)</text>
+<text x="300" y="102" fill="#ffffff" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end">516</text>
+<circle cx="30" cy="123" r="4" fill="#7c5cff"/>
+<text x="44" y="128" fill="#c9c9d6" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14">Pull requests</text>
+<text x="300" y="128" fill="#ffffff" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end">14</text>
+<circle cx="30" cy="149" r="4" fill="#7c5cff"/>
+<text x="44" y="154" fill="#c9c9d6" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14">Public repos</text>
+<text x="300" y="154" fill="#ffffff" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end">76</text>
+<circle cx="30" cy="175" r="4" fill="#7c5cff"/>
+<text x="44" y="180" fill="#c9c9d6" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14">Stars earned</text>
+<text x="300" y="180" fill="#ffffff" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end">3</text>
+<line x1="330" y1="60" x2="330" y2="196" stroke="#2e2660"/>
+<text x="400" y="92" fill="#ffffff" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle">2</text>
+<text x="400" y="112" fill="#8d8d9e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" text-anchor="middle">Current streak (days)</text>
+<text x="400" y="154" fill="#ffffff" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle">21</text>
+<text x="400" y="174" fill="#8d8d9e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" text-anchor="middle">Longest streak (days)</text>
+</svg>
