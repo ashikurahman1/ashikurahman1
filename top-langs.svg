@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="220" viewBox="0 0 350 220" role="img" aria-label="Most used languages">
+<rect x="0.5" y="0.5" width="349" height="219" rx="12" fill="#0a0a0f" stroke="#2e2660"/>
+<text x="24" y="38" fill="#a995ff" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600">Most used languages</text>
+<clipPath id="r"><rect x="24" y="56" width="302" height="10" rx="5"/></clipPath><g clip-path="url(#r)"><rect x="24.0" y="56" width="140.8" height="10" fill="#3178c6"/><rect x="164.8" y="56" width="135.4" height="10" fill="#f1e05a"/><rect x="300.2" y="56" width="15.0" height="10" fill="#e34c26"/><rect x="315.2" y="56" width="10.3" height="10" fill="#663399"/><rect x="325.5" y="56" width="2.0" height="10" fill="#3572A5"/><rect x="327.5" y="56" width="2.0" height="10" fill="#384d54"/></g>
+<circle cx="29" cy="96" r="5" fill="#3178c6"/>
+<text x="40" y="100" fill="#c9c9d6" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13">TypeScript <tspan fill="#8d8d9e">46.6%</tspan></text>
+<circle cx="189" cy="96" r="5" fill="#f1e05a"/>
+<text x="200" y="100" fill="#c9c9d6" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13">JavaScript <tspan fill="#8d8d9e">44.8%</tspan></text>
+<circle cx="29" cy="126" r="5" fill="#e34c26"/>
+<text x="40" y="130" fill="#c9c9d6" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13">HTML <tspan fill="#8d8d9e">5.0%</tspan></text>
+<circle cx="189" cy="126" r="5" fill="#663399"/>
+<text x="200" y="130" fill="#c9c9d6" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13">CSS <tspan fill="#8d8d9e">3.4%</tspan></text>
+<circle cx="29" cy="156" r="5" fill="#3572A5"/>
+<text x="40" y="160" fill="#c9c9d6" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13">Python <tspan fill="#8d8d9e">0.1%</tspan></text>
+<circle cx="189" cy="156" r="5" fill="#384d54"/>
+<text x="200" y="160" fill="#c9c9d6" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13">Dockerfile <tspan fill="#8d8d9e">0.0%</tspan></text>
+</svg>
