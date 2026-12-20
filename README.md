@@ -56,8 +56,8 @@ const ashikur = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://needyshare.com">Needy Share</a></h4>
-      Investment platform. Sign up, KYC check, deposits and daily earnings. Wallet updates run inside DB transactions so money never goes missing.
+      <h4>Investment Portal</h4>
+      Asset-backed investment platform for a private client. Sign up, KYC check, deposits and daily earnings. Wallet updates run inside DB transactions so money never goes missing.
       <br/><br/>
       <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" />
       <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma" />
